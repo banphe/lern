@@ -1,0 +1,1559 @@
+{
+  "videos": [
+    {
+      "id": "l7M3_hCy13k",
+      "title": "1. Warming Up — Feet & Legs",
+      "duration": 278
+    },
+    {
+      "id": "29ZAHg_MWKI",
+      "title": "2. Full Leg Massage",
+      "duration": 1082
+    },
+    {
+      "id": "wnTBzyovuUQ",
+      "title": "3. Arm & Hand Massage",
+      "duration": 351
+    },
+    {
+      "id": "bTNjqO-NpWM",
+      "title": "4. Abdominal Wave",
+      "duration": 115
+    },
+    {
+      "id": "THdmt4fTcwI",
+      "title": "5. Back Massage",
+      "duration": 482
+    },
+    {
+      "id": "x8i5ARAGx6U",
+      "title": "6. Back Lines & Hip",
+      "duration": 1327
+    },
+    {
+      "id": "Wq5XESFwHB0",
+      "title": "7. Sole & Thigh Pressure",
+      "duration": 420
+    },
+    {
+      "id": "UIY_rKItO4E",
+      "title": "8. Upper Body & Neck",
+      "duration": 513
+    },
+    {
+      "id": "o_Xm3iS5Psc",
+      "title": "The Best",
+      "duration": 1592
+    },
+    {
+      "id": "pNQSdaeuKNw",
+      "title": "Colle Chance Arms and shoulders",
+      "duration": 1561
+    },
+    {
+      "id": "jFkUjP1YP8Y",
+      "title": "Japanese Deep Stretching That Released My Whole Body Tension",
+      "duration": 3506
+    }
+  ],
+  "techniques": [
+    {
+      "id": 1,
+      "videoId": "l7M3_hCy13k",
+      "name": "1. Dorsal Stretch",
+      "start": 34,
+      "end": 41.29280718182721,
+      "thumb": 36
+    },
+    {
+      "id": 2,
+      "videoId": "l7M3_hCy13k",
+      "name": "2. Warming Up Feet & Legs; Patella Circles",
+      "start": 45,
+      "end": 146,
+      "thumb": 70
+    },
+    {
+      "id": 4,
+      "videoId": "l7M3_hCy13k",
+      "name": "4. Points Inner Border of Foot; Heel Press",
+      "start": 147,
+      "end": 231,
+      "thumb": 190
+    },
+    {
+      "id": 5,
+      "videoId": "l7M3_hCy13k",
+      "name": "5. Heel Press Line 1, Outer Lower Leg",
+      "start": 250,
+      "end": 273,
+      "thumb": 258
+    },
+    {
+      "id": 6,
+      "videoId": "29ZAHg_MWKI",
+      "name": "6. Palm Press Line 1+2, Inner Leg",
+      "start": 13,
+      "end": 64,
+      "thumb": 13
+    },
+    {
+      "id": 7,
+      "videoId": "29ZAHg_MWKI",
+      "name": "7. Butterfly Press",
+      "start": 74,
+      "end": 92,
+      "thumb": 74
+    },
+    {
+      "id": 8,
+      "videoId": "29ZAHg_MWKI",
+      "name": "8. Foot Press Line 3, Inner Leg",
+      "start": 105,
+      "end": 132,
+      "thumb": 105
+    },
+    {
+      "id": 9,
+      "videoId": "29ZAHg_MWKI",
+      "name": "9. Pulling the Front Thigh",
+      "start": 138,
+      "end": 166,
+      "thumb": 145
+    },
+    {
+      "id": 10,
+      "videoId": "29ZAHg_MWKI",
+      "name": "10. Two Hands Pull",
+      "start": 171,
+      "end": 206,
+      "thumb": 179
+    },
+    {
+      "id": 11,
+      "videoId": "29ZAHg_MWKI",
+      "name": "11. Heel Press Line 2, Inner Leg",
+      "start": 217,
+      "end": 238,
+      "thumb": 223
+    },
+    {
+      "id": 12,
+      "videoId": "29ZAHg_MWKI",
+      "name": "12. Outside Push",
+      "start": 250,
+      "end": 270,
+      "thumb": 259
+    },
+    {
+      "id": 13,
+      "videoId": "29ZAHg_MWKI",
+      "name": "13. Heel Walk on Tight Tendon",
+      "start": 276,
+      "end": 298,
+      "thumb": 291
+    },
+    {
+      "id": 14,
+      "videoId": "29ZAHg_MWKI",
+      "name": "14. Pulling the Calf",
+      "start": 317,
+      "end": 324,
+      "thumb": 321
+    },
+    {
+      "id": 15,
+      "videoId": "29ZAHg_MWKI",
+      "name": "15. Dragging the Calf Muscles",
+      "start": 327,
+      "end": 351,
+      "thumb": 335
+    },
+    {
+      "id": 16,
+      "videoId": "29ZAHg_MWKI",
+      "name": "16. Thigh Squeeze",
+      "start": 353,
+      "end": 389,
+      "thumb": 385
+    },
+    {
+      "id": 17,
+      "videoId": "29ZAHg_MWKI",
+      "name": "17. Thumb Press Line 1, Outside Lower Leg",
+      "start": 390,
+      "end": 408,
+      "thumb": 402
+    },
+    {
+      "id": 18,
+      "videoId": "29ZAHg_MWKI",
+      "name": "18. Lower Leg Stretch",
+      "start": 427,
+      "end": 430,
+      "thumb": 429
+    },
+    {
+      "id": 19,
+      "videoId": "29ZAHg_MWKI",
+      "name": "19. Arm Roll on the Back of the Thigh",
+      "start": 433,
+      "end": 458,
+      "thumb": 456
+    },
+    {
+      "id": 20,
+      "videoId": "29ZAHg_MWKI",
+      "name": "20. Heel Press with Additional Stretching",
+      "start": 460,
+      "end": 491,
+      "thumb": 471
+    },
+    {
+      "id": 21,
+      "videoId": "29ZAHg_MWKI",
+      "name": "21. Foot Press Against Back of Thigh",
+      "start": 498,
+      "end": 507,
+      "thumb": 498
+    },
+    {
+      "id": 22,
+      "videoId": "29ZAHg_MWKI",
+      "name": "22. Lower Back Relief",
+      "start": 509,
+      "end": 530,
+      "thumb": 522
+    },
+    {
+      "id": 23,
+      "videoId": "29ZAHg_MWKI",
+      "name": "23. Arm Roll on the Front Thigh",
+      "start": 544,
+      "end": 591,
+      "thumb": 545
+    },
+    {
+      "id": 24,
+      "videoId": "29ZAHg_MWKI",
+      "name": "24. Arm Roll on the Inner Thigh",
+      "start": 594,
+      "end": 638,
+      "thumb": 605
+    },
+    {
+      "id": 25,
+      "videoId": "29ZAHg_MWKI",
+      "name": "25. Elbow Slide on the Outer Thigh",
+      "start": 642,
+      "end": 697,
+      "thumb": 675
+    },
+    {
+      "id": 26,
+      "videoId": "29ZAHg_MWKI",
+      "name": "26. Arm Roll on the Inner Lower Leg",
+      "start": 704,
+      "end": 731,
+      "thumb": 719
+    },
+    {
+      "id": 27,
+      "videoId": "29ZAHg_MWKI",
+      "name": "27. Elbow Press Beside the Shin Bone",
+      "start": 736,
+      "end": 792,
+      "thumb": 783
+    },
+    {
+      "id": 28,
+      "videoId": "29ZAHg_MWKI",
+      "name": "28. Elbow Slide on the Outer Lower Leg",
+      "start": 796,
+      "end": 860,
+      "thumb": 827
+    },
+    {
+      "id": 29,
+      "videoId": "29ZAHg_MWKI",
+      "name": "29. Palm Press on the Leaning Outer Leg",
+      "start": 883,
+      "end": 904,
+      "thumb": 893
+    },
+    {
+      "id": 30,
+      "videoId": "29ZAHg_MWKI",
+      "name": "30. Crossed Thumb Press Line 3, Outer Leg",
+      "start": 907,
+      "end": 939,
+      "thumb": 935
+    },
+    {
+      "id": 31,
+      "videoId": "29ZAHg_MWKI",
+      "name": "31. Heel Press Line 3, Outer Leg",
+      "start": 945,
+      "end": 971,
+      "thumb": 961
+    },
+    {
+      "id": 32,
+      "videoId": "29ZAHg_MWKI",
+      "name": "32. Upper Leg Stretch",
+      "start": 983,
+      "end": 994,
+      "thumb": 990
+    },
+    {
+      "id": 33,
+      "videoId": "29ZAHg_MWKI",
+      "name": "33. Lower Leg Stretch",
+      "start": 995,
+      "end": 1002,
+      "thumb": 1001
+    },
+    {
+      "id": 34,
+      "videoId": "29ZAHg_MWKI",
+      "name": "34. Spinal Twist",
+      "start": 1016,
+      "end": 1025,
+      "thumb": 1023
+    },
+    {
+      "id": 35,
+      "videoId": "29ZAHg_MWKI",
+      "name": "35. Stretching the Front of the Leg",
+      "start": 1031,
+      "end": 1046,
+      "thumb": 1039
+    },
+    {
+      "id": 36,
+      "videoId": "29ZAHg_MWKI",
+      "name": "36. Stretching the Back of the Leg",
+      "start": 1052,
+      "end": 1064.961,
+      "thumb": 1054
+    },
+    {
+      "id": 37,
+      "videoId": "wnTBzyovuUQ",
+      "name": "37. Palm Walk on the Inside Arm",
+      "start": 27,
+      "end": 62,
+      "thumb": 35
+    },
+    {
+      "id": 38,
+      "videoId": "wnTBzyovuUQ",
+      "name": "38. Line 1 Inner Arm",
+      "start": 65,
+      "end": 97,
+      "thumb": 79
+    },
+    {
+      "id": 39,
+      "videoId": "wnTBzyovuUQ",
+      "name": "39. Line 2 Inner Arm",
+      "start": 102,
+      "end": 145,
+      "thumb": 114
+    },
+    {
+      "id": 40,
+      "videoId": "wnTBzyovuUQ",
+      "name": "40. Line 1 Outer Arm",
+      "start": 147,
+      "end": 183,
+      "thumb": 168
+    },
+    {
+      "id": 41,
+      "videoId": "wnTBzyovuUQ",
+      "name": "41. Line 2 Outer Arm",
+      "start": 184,
+      "end": 222,
+      "thumb": 209
+    },
+    {
+      "id": 42,
+      "videoId": "wnTBzyovuUQ",
+      "name": "42. Squeezing Palm and Fingers",
+      "start": 239,
+      "end": 260,
+      "thumb": 249
+    },
+    {
+      "id": 43,
+      "videoId": "wnTBzyovuUQ",
+      "name": "43. Finger Massage",
+      "start": 269,
+      "end": 296,
+      "thumb": 272
+    },
+    {
+      "id": 44,
+      "videoId": "wnTBzyovuUQ",
+      "name": "44. Soft Pulling on the Finger Tips",
+      "start": 298,
+      "end": 300,
+      "thumb": 299
+    },
+    {
+      "id": 45,
+      "videoId": "wnTBzyovuUQ",
+      "name": "45. Metacarpal Stretch",
+      "start": 302,
+      "end": 309,
+      "thumb": 306
+    },
+    {
+      "id": 46,
+      "videoId": "wnTBzyovuUQ",
+      "name": "46. Wrist and Finger Stretch",
+      "start": 312,
+      "end": 317,
+      "thumb": 315
+    },
+    {
+      "id": 47,
+      "videoId": "wnTBzyovuUQ",
+      "name": "47. Dorsal Stretch",
+      "start": 319,
+      "end": 341.481,
+      "thumb": 339
+    },
+    {
+      "id": 48,
+      "videoId": "bTNjqO-NpWM",
+      "name": "48. Abdominal Wave",
+      "start": 7,
+      "end": 120,
+      "thumb": 7
+    },
+    {
+      "id": 49,
+      "videoId": "THdmt4fTcwI",
+      "name": "49. Arm Extension",
+      "start": 28,
+      "end": 68,
+      "thumb": 37
+    },
+    {
+      "id": 50,
+      "videoId": "THdmt4fTcwI",
+      "name": "50. Palm Press on the Outer Arm",
+      "start": 39,
+      "end": 68,
+      "thumb": 52
+    },
+    {
+      "id": 51,
+      "videoId": "THdmt4fTcwI",
+      "name": "51. Triangle Position Arm Stretch",
+      "start": 78,
+      "end": 84,
+      "thumb": 81
+    },
+    {
+      "id": 52,
+      "videoId": "THdmt4fTcwI",
+      "name": "52. Two Hands Pulling the Trapezius",
+      "start": 95,
+      "end": 124,
+      "thumb": 117
+    },
+    {
+      "id": 53,
+      "videoId": "THdmt4fTcwI",
+      "name": "53. Thumb Press on the Scapula",
+      "start": 129,
+      "end": 155,
+      "thumb": 142
+    },
+    {
+      "id": 54,
+      "videoId": "THdmt4fTcwI",
+      "name": "54. Thumb Press Outer Border of Scapula",
+      "start": 158,
+      "end": 185,
+      "thumb": 180
+    },
+    {
+      "id": 55,
+      "videoId": "THdmt4fTcwI",
+      "name": "55. The Outer Sen Line of the Back",
+      "start": 188,
+      "end": 266,
+      "thumb": 210
+    },
+    {
+      "id": 56,
+      "videoId": "THdmt4fTcwI",
+      "name": "56. Hip Points",
+      "start": 285,
+      "end": 302,
+      "thumb": 298
+    },
+    {
+      "id": 57,
+      "videoId": "THdmt4fTcwI",
+      "name": "57. Palm Press on the Flexed Leg",
+      "start": 306,
+      "end": 346,
+      "thumb": 330
+    },
+    {
+      "id": 58,
+      "videoId": "THdmt4fTcwI",
+      "name": "58. Butterfly Press on the Straightened Leg",
+      "start": 351,
+      "end": 371,
+      "thumb": 351
+    },
+    {
+      "id": 59,
+      "videoId": "THdmt4fTcwI",
+      "name": "59. Arm Roll & Elbow Press on the Sole",
+      "start": 378,
+      "end": 431,
+      "thumb": 383
+    },
+    {
+      "id": 60,
+      "videoId": "THdmt4fTcwI",
+      "name": "60. Spinal Twist",
+      "start": 438,
+      "end": 449.361,
+      "thumb": 445
+    },
+    {
+      "id": 61,
+      "videoId": "x8i5ARAGx6U",
+      "name": "61. Heel Press on the 2 Sen Lines of the Back",
+      "start": 36,
+      "end": 145,
+      "thumb": 39
+    },
+    {
+      "id": 62,
+      "videoId": "x8i5ARAGx6U",
+      "name": "62. Thumbs Circle on the 2 Lines",
+      "start": 149,
+      "end": 256,
+      "thumb": 155
+    },
+    {
+      "id": 63,
+      "videoId": "x8i5ARAGx6U",
+      "name": "63. Thumbs Press on the 2 Lines",
+      "start": 261,
+      "end": 320,
+      "thumb": 272
+    },
+    {
+      "id": 64,
+      "videoId": "x8i5ARAGx6U",
+      "name": "64. Sacrum Energy Press",
+      "start": 325,
+      "end": 332,
+      "thumb": 327
+    },
+    {
+      "id": 65,
+      "videoId": "x8i5ARAGx6U",
+      "name": "65. Thumb Press on the Inner Sen Line",
+      "start": 344,
+      "end": 542,
+      "thumb": 440
+    },
+    {
+      "id": 66,
+      "videoId": "x8i5ARAGx6U",
+      "name": "66. Hip Massage: 5 Techniques",
+      "start": 548,
+      "end": 648,
+      "thumb": 562
+    },
+    {
+      "id": 67,
+      "videoId": "x8i5ARAGx6U",
+      "name": "67. Heel Press on the Back of the Leg",
+      "start": 658,
+      "end": 680,
+      "thumb": 660
+    },
+    {
+      "id": 68,
+      "videoId": "x8i5ARAGx6U",
+      "name": "68. Arm Roll on the Sole",
+      "start": 690,
+      "end": 714,
+      "thumb": 696
+    },
+    {
+      "id": 69,
+      "videoId": "x8i5ARAGx6U",
+      "name": "69. Foot Press on the Back of the Thigh",
+      "start": 721,
+      "end": 743,
+      "thumb": 725
+    },
+    {
+      "id": 70,
+      "videoId": "x8i5ARAGx6U",
+      "name": "70. Lower Leg Stretch",
+      "start": 746,
+      "end": 755,
+      "thumb": 750
+    },
+    {
+      "id": 71,
+      "videoId": "x8i5ARAGx6U",
+      "name": "71. Plantar Flex",
+      "start": 1168,
+      "end": 1174,
+      "thumb": 1170
+    },
+    {
+      "id": 72,
+      "videoId": "x8i5ARAGx6U",
+      "name": "72. Crossed Lower Leg Stretch",
+      "start": 1177,
+      "end": 1192,
+      "thumb": 1180
+    },
+    {
+      "id": 73,
+      "videoId": "x8i5ARAGx6U",
+      "name": "73. Cobra Spinal Stretch",
+      "start": 1198,
+      "end": 1210,
+      "thumb": 1207
+    },
+    {
+      "id": 74,
+      "videoId": "x8i5ARAGx6U",
+      "name": "74. Pelvis Stretch",
+      "start": 1217,
+      "end": 1227,
+      "thumb": 1223
+    },
+    {
+      "id": 75,
+      "videoId": "x8i5ARAGx6U",
+      "name": "75. Elephant Walk",
+      "start": 1234,
+      "end": 1284,
+      "thumb": 1249
+    },
+    {
+      "id": 76,
+      "videoId": "x8i5ARAGx6U",
+      "name": "76. Standing on the Sole",
+      "start": 1291,
+      "end": 1321.04,
+      "thumb": 1317
+    },
+    {
+      "id": 77,
+      "videoId": "Wq5XESFwHB0",
+      "name": "77. Knee Press on the Back of the Thigh",
+      "start": 18,
+      "end": 59,
+      "thumb": 35
+    },
+    {
+      "id": 78,
+      "videoId": "Wq5XESFwHB0",
+      "name": "78. 13 Points on the Right Sole",
+      "start": 68.17518750186875,
+      "end": 158,
+      "thumb": 66
+    },
+    {
+      "id": 79,
+      "videoId": "Wq5XESFwHB0",
+      "name": "79. Alternative Heel Press on Back of Thigh",
+      "start": 164.2200824918163,
+      "end": 195.166622557286,
+      "thumb": 169
+    },
+    {
+      "id": 80,
+      "videoId": "Wq5XESFwHB0",
+      "name": "80. Wgniatanie spodu ud + trzęsienie",
+      "start": 287,
+      "end": 350.24858644975694,
+      "thumb": 323
+    },
+    {
+      "id": 81,
+      "videoId": "Wq5XESFwHB0",
+      "name": "81. Shaking the Legs",
+      "start": 331,
+      "end": 353,
+      "thumb": 338
+    },
+    {
+      "id": 82,
+      "videoId": "Wq5XESFwHB0",
+      "name": "82. Lower Leg Stretch",
+      "start": 360,
+      "end": 367,
+      "thumb": 365
+    },
+    {
+      "id": 83,
+      "videoId": "Wq5XESFwHB0",
+      "name": "83. Crossed Legs Lower Body Stretch",
+      "start": 371,
+      "end": 387,
+      "thumb": 379
+    },
+    {
+      "id": 84,
+      "videoId": "Wq5XESFwHB0",
+      "name": "84. Crossed Legs Back Stretch",
+      "start": 389,
+      "end": 411.221,
+      "thumb": 408
+    },
+    {
+      "id": 85,
+      "videoId": "UIY_rKItO4E",
+      "name": "85. Side Twist",
+      "start": 7,
+      "end": 21,
+      "thumb": 18
+    },
+    {
+      "id": 86,
+      "videoId": "UIY_rKItO4E",
+      "name": "86. Chest Widener",
+      "start": 31,
+      "end": 36,
+      "thumb": 32
+    },
+    {
+      "id": 87,
+      "videoId": "UIY_rKItO4E",
+      "name": "87. Facial Lines",
+      "start": 49,
+      "end": 101,
+      "thumb": 75
+    },
+    {
+      "id": 88,
+      "videoId": "UIY_rKItO4E",
+      "name": "88. Spider Jump",
+      "start": 104,
+      "end": 127,
+      "thumb": 123
+    },
+    {
+      "id": 89,
+      "videoId": "UIY_rKItO4E",
+      "name": "89. Sagittal Line",
+      "start": 133,
+      "end": 158,
+      "thumb": 142
+    },
+    {
+      "id": 90,
+      "videoId": "UIY_rKItO4E",
+      "name": "90. Coronal Line",
+      "start": 161,
+      "end": 174,
+      "thumb": 170
+    },
+    {
+      "id": 91,
+      "videoId": "UIY_rKItO4E",
+      "name": "91. 5 Energy Points",
+      "start": 186,
+      "end": 223,
+      "thumb": 213
+    },
+    {
+      "id": 92,
+      "videoId": "UIY_rKItO4E",
+      "name": "92. Neck Squeeze with Thumbs",
+      "start": 228,
+      "end": 279,
+      "thumb": 268
+    },
+    {
+      "id": 93,
+      "videoId": "UIY_rKItO4E",
+      "name": "93. Neck Squeeze with Heels",
+      "start": 281,
+      "end": 314,
+      "thumb": 287
+    },
+    {
+      "id": 94,
+      "videoId": "UIY_rKItO4E",
+      "name": "94. Arm Rolls on the Shoulder",
+      "start": 316,
+      "end": 332,
+      "thumb": 325
+    },
+    {
+      "id": 95,
+      "videoId": "UIY_rKItO4E",
+      "name": "95. Elbow Pivot Lever",
+      "start": 342,
+      "end": 396,
+      "thumb": 370
+    },
+    {
+      "id": 96,
+      "videoId": "UIY_rKItO4E",
+      "name": "96. Soft Stretch Forward",
+      "start": 418,
+      "end": 425,
+      "thumb": 419
+    },
+    {
+      "id": 97,
+      "videoId": "UIY_rKItO4E",
+      "name": "97. Relaxing Heel Press",
+      "start": 430,
+      "end": 462,
+      "thumb": 437
+    },
+    {
+      "id": 98,
+      "videoId": "UIY_rKItO4E",
+      "name": "98. Finger Tip Percussion",
+      "start": 466,
+      "end": 498,
+      "thumb": 483
+    },
+    {
+      "id": 114,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Foot stretching",
+      "start": 104.75642150580298,
+      "end": 117.23589711338158,
+      "thumb": 111
+    },
+    {
+      "id": 106,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Nowa technika",
+      "start": 119.40771197301855,
+      "end": 134.90898192639617,
+      "thumb": 125
+    },
+    {
+      "id": 107,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Nowa technika",
+      "start": 136.03974800119036,
+      "end": 151.32307449657773,
+      "thumb": 137
+    },
+    {
+      "id": 108,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Nowa technika",
+      "start": 153.1487197301855,
+      "end": 164.3884575339748,
+      "thumb": 155
+    },
+    {
+      "id": 109,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Nowa technika",
+      "start": 166.41025187977382,
+      "end": 170.67511159607182,
+      "thumb": 171
+    },
+    {
+      "id": 117,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Nowa technika",
+      "start": 175.45384057137187,
+      "end": 187.8679331415534,
+      "thumb": 183
+    },
+    {
+      "id": 116,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Nowa technika",
+      "start": 193.3543100882849,
+      "end": 193.80343219918657,
+      "thumb": 193
+    },
+    {
+      "id": 120,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Nowa technika",
+      "start": 195,
+      "end": 196,
+      "thumb": 195
+    },
+    {
+      "id": 103,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Nowa technika",
+      "start": 197.69357837516117,
+      "end": 207.8025501041563,
+      "thumb": 201
+    },
+    {
+      "id": 110,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Nowa technika",
+      "start": 230.0204935621466,
+      "end": 240.67432393611745,
+      "thumb": 239
+    },
+    {
+      "id": 121,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Nowa technika",
+      "start": 242,
+      "end": 264,
+      "thumb": 247
+    },
+    {
+      "id": 122,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Nowa technika",
+      "start": 256,
+      "end": 264,
+      "thumb": 258
+    },
+    {
+      "id": 111,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Nowa technika",
+      "start": 276.47817482392617,
+      "end": 296.82688435671065,
+      "thumb": 283
+    },
+    {
+      "id": 118,
+      "videoId": "pNQSdaeuKNw",
+      "name": "Nowa technika",
+      "start": 106.65624938002183,
+      "end": 210.63901791488942,
+      "thumb": 111
+    },
+    {
+      "id": 119,
+      "videoId": "pNQSdaeuKNw",
+      "name": "Nowa technika",
+      "start": 278.3356330919552,
+      "end": 295.014402102966,
+      "thumb": 285
+    },
+    {
+      "id": 115,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Swieca",
+      "start": 675.7865489534769,
+      "end": 694.9576430909632,
+      "thumb": 676
+    },
+    {
+      "id": 105,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Nowa technika",
+      "start": 1163.8979863108818,
+      "end": 1197.2856304334887,
+      "thumb": 1188
+    },
+    {
+      "id": 124,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Nowa technika",
+      "start": 1197.1760142842973,
+      "end": 1201.4754290248984,
+      "thumb": 1200
+    },
+    {
+      "id": 125,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Nowa technika",
+      "start": 1201,
+      "end": 1221,
+      "thumb": 1216
+    },
+    {
+      "id": 126,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Nowa technika",
+      "start": 1222,
+      "end": 1226,
+      "thumb": 1223
+    },
+    {
+      "id": 127,
+      "videoId": "pNQSdaeuKNw",
+      "name": "Nowa technika",
+      "start": 0,
+      "end": 1046,
+      "thumb": 120
+    },
+    {
+      "id": 128,
+      "videoId": "jFkUjP1YP8Y",
+      "name": "Nowa technika",
+      "start": 173,
+      "end": 3346,
+      "thumb": 0
+    },
+    {
+      "id": 129,
+      "videoId": "jFkUjP1YP8Y",
+      "name": "Nowa technika",
+      "start": 173,
+      "end": 3346,
+      "thumb": 0
+    },
+    {
+      "id": 130,
+      "videoId": "jFkUjP1YP8Y",
+      "name": "Nowa technika",
+      "start": 403,
+      "end": 424,
+      "thumb": 415
+    },
+    {
+      "id": 134,
+      "videoId": "jFkUjP1YP8Y",
+      "name": "Nowa technika",
+      "start": 1321,
+      "end": 1335,
+      "thumb": 1325
+    },
+    {
+      "id": 135,
+      "videoId": "jFkUjP1YP8Y",
+      "name": "Nowa technika",
+      "start": 1346,
+      "end": 1366,
+      "thumb": 1357
+    },
+    {
+      "id": 137,
+      "videoId": "jFkUjP1YP8Y",
+      "name": "Nowa technika",
+      "start": 1552,
+      "end": 1573,
+      "thumb": 1567
+    },
+    {
+      "id": 138,
+      "videoId": "jFkUjP1YP8Y",
+      "name": "Nowa technika",
+      "start": 1589,
+      "end": 1599,
+      "thumb": 1595
+    },
+    {
+      "id": 139,
+      "videoId": "jFkUjP1YP8Y",
+      "name": "Nowa technika",
+      "start": 1676,
+      "end": 1688,
+      "thumb": 1681
+    },
+    {
+      "id": 140,
+      "videoId": "jFkUjP1YP8Y",
+      "name": "Nowa technika",
+      "start": 1743,
+      "end": 1762,
+      "thumb": 1759
+    },
+    {
+      "id": 142,
+      "videoId": "jFkUjP1YP8Y",
+      "name": "Nowa technika",
+      "start": 3207,
+      "end": 3234,
+      "thumb": 3214
+    },
+    {
+      "id": 143,
+      "videoId": "jFkUjP1YP8Y",
+      "name": "Nowa technika",
+      "start": 3303,
+      "end": 3337,
+      "thumb": 3315
+    },
+    {
+      "id": 145,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Nowa technika",
+      "start": 300.478174823926,
+      "end": 321.478174823926,
+      "thumb": 304
+    },
+    {
+      "id": 146,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Nowa technika",
+      "start": 333.478174823926,
+      "end": 357.478174823926,
+      "thumb": 344
+    },
+    {
+      "id": 147,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Nowa technika",
+      "start": 358.478174823926,
+      "end": 386.478174823926,
+      "thumb": 374
+    },
+    {
+      "id": 148,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Nowa technika",
+      "start": 399.478174823926,
+      "end": 411.478174823926,
+      "thumb": 401
+    },
+    {
+      "id": 149,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Nowa technika",
+      "start": 412.478174823926,
+      "end": 415.478174823926,
+      "thumb": 415
+    },
+    {
+      "id": 150,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Nowa technika",
+      "start": 419.478174823926,
+      "end": 431.478174823926,
+      "thumb": 423
+    },
+    {
+      "id": 151,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Nowa technika",
+      "start": 434.478174823926,
+      "end": 441.478174823926,
+      "thumb": 439
+    },
+    {
+      "id": 152,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Nowa technika",
+      "start": 442.478174823926,
+      "end": 453.478174823926,
+      "thumb": 450
+    },
+    {
+      "id": 153,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Nowa technika",
+      "start": 453.478174823926,
+      "end": 469.478174823926,
+      "thumb": 466
+    },
+    {
+      "id": 155,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Nowa technika",
+      "start": 473.478174823926,
+      "end": 480.478174823926,
+      "thumb": 479
+    },
+    {
+      "id": 156,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Nowa technika",
+      "start": 481.478174823926,
+      "end": 492.478174823926,
+      "thumb": 485
+    },
+    {
+      "id": 157,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Nowa technika",
+      "start": 494.478174823926,
+      "end": 508.478174823926,
+      "thumb": 500
+    },
+    {
+      "id": 158,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Nowa technika",
+      "start": 510.478174823926,
+      "end": 520.478174823926,
+      "thumb": 514
+    },
+    {
+      "id": 159,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Nowa technika",
+      "start": 520.478174823926,
+      "end": 532.478174823926,
+      "thumb": 520
+    },
+    {
+      "id": 160,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Nowa technika",
+      "start": 534.478174823926,
+      "end": 540.478174823926,
+      "thumb": 534
+    },
+    {
+      "id": 161,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Nowa technika",
+      "start": 542.478174823926,
+      "end": 561.478174823926,
+      "thumb": 542
+    },
+    {
+      "id": 165,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Nowa technika",
+      "start": 322.478174823926,
+      "end": 328.478174823926,
+      "thumb": 324
+    },
+    {
+      "id": 167,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Nowa technika",
+      "start": 701.786548953477,
+      "end": 706.786548953477,
+      "thumb": 705
+    },
+    {
+      "id": 168,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Nowa technika",
+      "start": 709.786548953477,
+      "end": 723.786548953477,
+      "thumb": 717
+    },
+    {
+      "id": 169,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Nowa technika",
+      "start": 725.786548953477,
+      "end": 751.786548953477,
+      "thumb": 739
+    },
+    {
+      "id": 170,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Nowa technika",
+      "start": 753.786548953477,
+      "end": 784.786548953477,
+      "thumb": 754
+    },
+    {
+      "id": 171,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Nowa technika",
+      "start": 788.786548953477,
+      "end": 804.786548953477,
+      "thumb": 789
+    },
+    {
+      "id": 172,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Nowa technika",
+      "start": 823.786548953477,
+      "end": 835.786548953477,
+      "thumb": 829
+    },
+    {
+      "id": 173,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Nowa technika",
+      "start": 835.786548953477,
+      "end": 852.786548953477,
+      "thumb": 836
+    },
+    {
+      "id": 174,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Nowa technika",
+      "start": 848.786548953477,
+      "end": 852.786548953477,
+      "thumb": 849
+    },
+    {
+      "id": 175,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Nowa technika",
+      "start": 857.786548953477,
+      "end": 869.786548953477,
+      "thumb": 860
+    },
+    {
+      "id": 176,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Nowa technika",
+      "start": 878.786548953477,
+      "end": 901.786548953477,
+      "thumb": 885
+    },
+    {
+      "id": 177,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Nowa technika",
+      "start": 905.786548953477,
+      "end": 909.786548953477,
+      "thumb": 908
+    },
+    {
+      "id": 178,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Nowa technika",
+      "start": 916.786548953477,
+      "end": 956.786548953477,
+      "thumb": 957
+    },
+    {
+      "id": 179,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Nowa technika",
+      "start": 960.786548953477,
+      "end": 993.78654895348,
+      "thumb": 981
+    },
+    {
+      "id": 180,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Nowa technika",
+      "start": 1004.78654895348,
+      "end": 1026.78654895348,
+      "thumb": 1018
+    },
+    {
+      "id": 181,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Nowa technika",
+      "start": 1030.78654895348,
+      "end": 1041.78654895348,
+      "thumb": 1037
+    },
+    {
+      "id": 182,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Nowa technika",
+      "start": 1069.78654895348,
+      "end": 1078.78654895348,
+      "thumb": 1072
+    },
+    {
+      "id": 183,
+      "videoId": "o_Xm3iS5Psc",
+      "name": "Nowa technika",
+      "start": 1085.78654895348,
+      "end": 1094.78654895348,
+      "thumb": 1091
+    }
+  ],
+  "sequences": [
+    {
+      "name": "Kuba",
+      "sections": [
+        {
+          "name": "Back-1",
+          "groups": [
+            {
+              "name": "🔵A Warm-up",
+              "techs": [
+                114,
+                106,
+                2
+              ]
+            },
+            {
+              "name": "🔵B Uda-Front",
+              "techs": [
+                6,
+                7,
+                12,
+                8
+              ]
+            },
+            {
+              "name": "🔵C Łydki",
+              "techs": [
+                14,
+                15,
+                16
+              ]
+            },
+            {
+              "name": "🔵D Uda-Back",
+              "techs": [
+                18,
+                19,
+                20
+              ]
+            },
+            {
+              "name": "kk",
+              "techs": [
+                130,
+                150,
+                138,
+                137
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Arms",
+          "groups": [
+            {
+              "name": "🟡A | Shoulder",
+              "techs": [
+                118
+              ]
+            },
+            {
+              "name": "🟡B | Dłoń wewnątrz",
+              "techs": [
+                42,
+                46
+              ]
+            },
+            {
+              "name": "🟡C | Nadgarstek",
+              "techs": [
+                119
+              ]
+            },
+            {
+              "name": "🟡D | Dłoń zenątrz",
+              "techs": [
+                43,
+                47
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Belly",
+          "groups": [
+            {
+              "name": "🔴A | Plecy",
+              "techs": [
+                61,
+                63,
+                64
+              ]
+            },
+            {
+              "name": "🔴B | Stopy - Nogi pojedyńczo",
+              "techs": [
+                68,
+                70,
+                177,
+                176,
+                67
+              ]
+            },
+            {
+              "name": "🔴C | Nogi Razem",
+              "techs": [
+                71,
+                72
+              ]
+            },
+            {
+              "name": "🔴D | PLecy Stretch + Słonik",
+              "techs": [
+                73,
+                75
+              ]
+            },
+            {
+              "name": "🔴E | Stopy - Chodzenie",
+              "techs": [
+                76
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Back-2",
+          "groups": [
+            {
+              "name": "🟣A | Flip Combo",
+              "techs": [
+                78,
+                79,
+                139
+              ]
+            },
+            {
+              "name": "🟣B | Stretch on back",
+              "techs": [
+                115,
+                82,
+                83
+              ]
+            },
+            {
+              "name": "🟣C | Wake up",
+              "techs": [
+                84
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sitting",
+          "groups": [
+            {
+              "name": "🟠A | Back Stretch",
+              "techs": [
+                85,
+                143,
+                96,
+                97
+              ]
+            },
+            {
+              "name": "🟠B | Shoulder",
+              "techs": [
+                124,
+                125,
+                95
+              ]
+            },
+            {
+              "name": "🟠A | Neck",
+              "techs": [
+                126,
+                142,
+                93,
+                92
+              ]
+            },
+            {
+              "name": "🟠D | Head",
+              "techs": [
+                89,
+                90,
+                91
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
